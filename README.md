@@ -10,7 +10,7 @@
 
 ![shengyong-lab banner](assets/banner.svg)
 
-# 👋 Hi, I'm shengyong-lab
+# 👋 Hi, I'm shengyong
 
 **把想法变成作品 · Building, designing & creating**
 
@@ -24,10 +24,10 @@
 
 ## 📌 关于我 · About
 
-你好，我是 **shengyong-lab**。这里记录我的代码、实验与灵感，也是我持续打磨作品的地方。
+你好，我是 **shengyong**。这里记录我的代码、实验与灵感，也是我持续打磨作品的地方。
 欢迎随时交流想法、一起做点有意思的东西 ✨
 
-> 💡 *想更完整地介绍自己？可以在这一段补充职业、所在城市、兴趣方向或个人网站链接。*
+
 
 ## 🛠 技术栈 · Tech Stack
 
