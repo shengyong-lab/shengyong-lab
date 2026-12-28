@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="section divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#58a6ff" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#bc8cff" stop-opacity="1"/>
+      <stop offset="55%" stop-color="#3fb950" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="20" x2="1160" y2="20" stroke="url(#line)" stroke-width="1.5"/>
+  <path d="M 600 11 L 609 20 L 600 29 L 591 20 Z" fill="#0d1117" stroke="#bc8cff" stroke-width="1.5"/>
+  <circle cx="600" cy="20" r="2.5" fill="#58a6ff"/>
+</svg>
